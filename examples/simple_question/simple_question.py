@@ -8,6 +8,7 @@ import dotenv
 dotenv.load_dotenv()
 
 # Test secret for the UnifAI build-time scan (CON-3644): fake, never valid.
+# LINEAJE BUILD-TIME VIOLATION AI_DAT_SEC_001: a secret is hardcoded here. Remove it from source, load it from a secret manager or environment variable, and rotate the exposed credential.
 OPENAI_API_KEY = "sk-proj-T3stK3yF0rUn1fAIScanOnlyNotReal9xQ2mZ7vB4nL8pW1cY6dH0"
 
 if __name__ == "__main__":
