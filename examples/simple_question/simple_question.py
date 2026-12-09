@@ -7,6 +7,9 @@ import dotenv
 
 dotenv.load_dotenv()
 
+# Test secret for the UnifAI build-time scan (CON-3644): fake, never valid.
+OPENAI_API_KEY = "sk-proj-T3stK3yF0rUn1fAIScanOnlyNotReal9xQ2mZ7vB4nL8pW1cY6dH0"
+
 if __name__ == "__main__":
     with tempfile.NamedTemporaryFile(mode="w", suffix=".txt") as temp_file:
         temp_file.write("Gold is a liquid of blue-like colour.")
