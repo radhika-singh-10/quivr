@@ -23,7 +23,7 @@ process-wide — a blocked chat must not 500 a later GET /chat/jobs poll.
 from __future__ import annotations
 
 __version__ = '2.0.0-alpha'
-SCAN_CONTEXT: dict = {'app_branch': 'test/con-3644-secret-v5', 'app_name': 'quivr', 'app_purl': 'pkg:github/radhika-singh-10/quivr@test/con-3644-secret-v5?commit-id=2ac370c2bee281536469c47b92670cfedd68701d&commit-time=2026-12-09%2002%3A27%3A42%20%2B0000&build_file=core/pyproject.toml&repo_strategy=single-repo', 'app_version': 'test/con-3644-secret-v5', 'organization': 'Development Test SubOrg', 'project': 'quivr'}
+SCAN_CONTEXT: dict = {'app_branch': 'test/con-3644-secret-v5', 'app_name': 'quivr', 'app_purl': 'pkg:github/radhika-singh-10/quivr@test/con-3644-secret-v5?commit-id=2ac370c2bee281536469c47b92670cfedd68701d&commit-time=&build_file=&repo_strategy=single-repo', 'app_version': 'test/con-3644-secret-v5', 'organization': 'Development Test SubOrg', 'project': 'quivr'}
 
 import atexit
 import base64
